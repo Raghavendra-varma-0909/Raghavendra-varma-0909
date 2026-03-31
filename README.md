@@ -8,7 +8,7 @@
 - 🌱 Learning: **Machine Learning, Deep Learning, System Design**
 - 💡 Interested in: **AI, Data Science, Full Stack Development**
 - 🎯 Goal: **Build impactful real-world AI products**
-- 📫 Reach me: **your-email@gmail.com**
+- 📫 Reach me: **aketiraghavendravarma@gmail.com**
 
 ---
 
